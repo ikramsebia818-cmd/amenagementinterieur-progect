@@ -1,0 +1,89 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  background: #f4f6f9;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+/* Container */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Titles */
+.card h2 {
+  margin-bottom: 15px;
+  color: #1e3c72;
+}
+
+/* Inputs */
+select, input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #2a5298;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1e3c72;
+}
+
+/* Result text */
+p {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Projects */
+#projects div {
+  background: white;
+  margin: 10px auto;
+  padding: 12px;
+  border-radius: 10px;
+  width: 80%;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Total card */
+.total {
+  grid-column: 1 / -1;
+  text-align: center;
+}
